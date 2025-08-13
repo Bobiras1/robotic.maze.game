@@ -1,0 +1,1 @@
+#first you have to install pygame module with pip install pygame then run the program normally. (DIY game explanation)The game requires a couple of players where the player gathering most points faster wins. enjoy!
